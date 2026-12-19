@@ -1,4 +1,7 @@
+Fork of unrar which adds MinGW support. Do not used for production.
+MinGW builds were tested with GCC 15 and GCC 16; enabling -flto currently fails with GCC internal compiler errors.
 
+---
                        Portable UnRAR version
 
 
